@@ -1,0 +1,23 @@
+﻿# ---------------------------------------------------------------------------
+# Large run artifacts / caches -- NOT source. Added when publishing this tree
+# to GitHub (the full working directory is ~2.4 GB, incl. a 120 MB .whl that
+# exceeds GitHub's 100 MB per-file hard limit).
+# ---------------------------------------------------------------------------
+scripts/val/
+outputs/
+logs/
+tensorboard_log/
+validation_log/
+*.whl
+
+# python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

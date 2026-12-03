@@ -1,0 +1,87 @@
+{
+  "n_states": 2048,
+  "n_questions": 64,
+  "anchor_count": 128,
+  "same_state_TS": {
+    "n": 2048,
+    "mean": 0.9736315193564616,
+    "median": 0.9999942776048343
+  },
+  "teacher_vs_onehot": {
+    "n": 2048,
+    "mean": 0.9553528539504541,
+    "median": 0.9999942776048344
+  },
+  "null_same_state_TS": {
+    "n": 2048,
+    "mean": 0.9741865907495071,
+    "median": 0.9984807880889264
+  },
+  "matched_pairs": {
+    "B_same_top1_diff_question": {
+      "n": 1387,
+      "mean": 0.9647661672634147,
+      "median": 1.0
+    },
+    "C_diff_top1_diff_question": {
+      "n": 1387,
+      "mean": 0.05263590051531755,
+      "median": 0.024606299212598437
+    },
+    "D_same_question_diff_state_same_top1": {
+      "n": 597,
+      "mean": 0.9961900721740811,
+      "median": 1.0
+    },
+    "B_null": {
+      "n": 1387,
+      "mean": 0.943679174748188,
+      "median": 0.9965204694448814
+    },
+    "C_null": {
+      "n": 1387,
+      "mean": 0.49503121015194895,
+      "median": 0.5280291580750458
+    }
+  },
+  "onehot_by_entropy": {
+    "0_to_0.1": {
+      "n": 1353,
+      "mean": 0.9992202637018934,
+      "median": 1.0
+    },
+    "0.1_to_0.5": {
+      "n": 214,
+      "mean": 0.9799872974536707,
+      "median": 0.9958712918879327
+    },
+    "0.5_to_1": {
+      "n": 210,
+      "mean": 0.8871700086047115,
+      "median": 0.9484211911737777
+    },
+    "1_to_inf": {
+      "n": 271,
+      "mean": 0.7697219359401961,
+      "median": 0.81910693621654
+    }
+  },
+  "rank_distance_quantiles": {
+    "0.5": 2.8611975828596314e-06,
+    "0.8": 0.008560703167917945,
+    "0.95": 0.07744475027467489
+  },
+  "rank_distance_vs_local_kl_spearman": 0.9065587112015137,
+  "gradient_proxy": {
+    "weight": 0.1,
+    "unweighted_ratio": 0.939419497178636,
+    "weighted_ratio": 0.0939419497178636,
+    "global_cosine": 0.24651122384120105,
+    "negative_cosine_fraction": 0.09225700164744646,
+    "per_token_weighted_ratio": {
+      "n": 1218,
+      "mean": 1.8309248389567423,
+      "median": 0.3175519361178738
+    }
+  }
+}

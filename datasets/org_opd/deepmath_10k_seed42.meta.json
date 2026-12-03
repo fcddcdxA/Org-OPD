@@ -1,0 +1,19 @@
+{
+  "n": 10000,
+  "seed": 42,
+  "source_rows": 103022,
+  "source_files": [
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00000-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00001-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00002-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00003-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00004-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00005-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00006-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00007-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00008-of-00010.parquet",
+    "/data/home/zdhs0051/zdhs0051_data/Project_for_LLM/Rethinking-OPD-main/datasets/DeepMath-103K/data/train-00009-of-00010.parquet"
+  ],
+  "sampling": "random permutation, first n nonempty distinct questions; first available R1 solution",
+  "manifest_sha256": "31fc6330c768de17968d583df7e03588b34457875aab32dec8f7b70461ac9af8"
+}
